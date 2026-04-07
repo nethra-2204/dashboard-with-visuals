@@ -1,14 +1,11 @@
-# 📊 Student Exam Performance Dashboard
+ Student Exam Performance Dashboard
 
 An interactive **data visualization dashboard** built using **Chart.js** and **PapaParse** to analyze student exam performance from a CSV dataset.
 
----
-
-## 🚀 Features
-
-- 📈 Real-time data visualization
-- 📂 Upload custom CSV datasets
-- 📊 Multiple chart types:
+ Features
+Real-time data visualization
+Upload custom CSV datasets
+Multiple chart types:
   - Study Hours vs Score
   - Pass/Fail Distribution
   - Grade Distribution
@@ -16,9 +13,9 @@ An interactive **data visualization dashboard** built using **Chart.js** and **P
   - Attendance vs Pass Rate
   - GPA vs Final Score
   - Subject-wise performance
-- 📉 Correlation analysis (GPA & Study Hours)
-- 📌 Key insights & patterns generation
-- 🎯 KPI metrics:
+- Correlation analysis (GPA & Study Hours)
+- Key insights & patterns generation
+- KPI metrics:
   - Total Students
   - Pass Rate
   - Average Score
@@ -26,9 +23,8 @@ An interactive **data visualization dashboard** built using **Chart.js** and **P
   - Study Hours
   - Attendance
 
----
 
-## 🛠️ Technologies Used
+Technologies Used
 
 - HTML5
 - CSS3
@@ -36,18 +32,14 @@ An interactive **data visualization dashboard** built using **Chart.js** and **P
 - Chart.js
 - PapaParse
 
----
+Project Structure
 
-## 📁 Project Structure
+student-performance-dashboard  
+ student_dashboard_dynamic.html  
+ student_exam_performance_dataset.csv (optional)  
+ README.md  
 
-📦 student-performance-dashboard  
- ┣ 📄 student_dashboard_dynamic.html  
- ┣ 📄 student_exam_performance_dataset.csv (optional)  
- ┗ 📄 README.md  
-
----
-
-## ⚙️ How It Works
+ How It Works
 
 1. The dashboard loads and tries to automatically detect a CSV file.  
 2. If no dataset is found, user uploads a CSV file.  
@@ -55,11 +47,9 @@ An interactive **data visualization dashboard** built using **Chart.js** and **P
 4. Data is processed (averages, correlations, grouping).  
 5. Charts are generated dynamically using Chart.js.  
 
----
+ How to Use
 
-## 📥 How to Use
-
-### Run Locally
+ Run Locally
 
 1. Clone the repository:
    git clone [Github](https://github.com/nethra-2204/dashboard-with-visuals)
@@ -69,9 +59,7 @@ An interactive **data visualization dashboard** built using **Chart.js** and **P
 
 3. Upload your dataset if required.
 
----
-
-## 📊 Dataset Requirements
+ Dataset Requirements
 
 CSV should include:
 
@@ -88,22 +76,16 @@ CSV should include:
 - study_environment  
 - age, gender  
 
----
-
-## 📌 Key Insights
+Key Insights
 
 - GPA strongly affects performance  
 - More study hours improve scores  
 - Attendance increases pass rate  
 - Social media negatively impacts results  
 
----
-
-## 👨‍💻 Author
+Author
 
 Nethra
-
-
 
 <img width="1883" height="1079" alt="image" src="https://github.com/user-attachments/assets/6a661c58-3c61-499e-943a-0d89637fd0fe" />
 <img width="1915" height="898" alt="image" src="https://github.com/user-attachments/assets/607deb8f-ff34-40b2-b6ef-2cd1f71b9686" />
